@@ -1,2 +1,3 @@
 # data-analysis
-Author - Ankit bhatnagar
+Author - Ankit Bhatnagar
+Practice Python for Data Science
